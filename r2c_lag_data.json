@@ -1,5 +1,390 @@
 [
   {
+    "id": "aws-amazon-bedrock-agentcore-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-announcing-aws-assurance-",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-aws-continuum",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Introducing AWS Continuum for software supply chain (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-ergo-open-weight-f",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-agent-registry-now-in",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Agent Registry now includes fleet view for centralized agent governance",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-bedrock-agentcore-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-bedrock-agentcore-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-claude-managed-agents-for",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-daybreak-red--gpt-6-cyber",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-bedrock-agentcore-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-service-affiliated-operat",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Service-affiliated operating mode is now generally available for AWS Private CA",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-athena-powered-by-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Athena powered by DuckDB, now available in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-redshift-serverles",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-redshift-extension",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-announces-ai-cost-gov",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS announces AI cost governance in AWS Billing and Cost Management",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-aws-continuum",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Introducing AWS Continuum for agents (Gated Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-high-frequenc",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-quick-now-consumes-ag",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Quick Now Consumes Agent Context from AWS Context",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-greenlight--preview-",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Greenlight (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-context-is-now-genera",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Context is now generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-bedrock-gateway-an",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-eks-announces-supp",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EKS announces support for agent and workload identity (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-aws-continuum",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Introducing AWS Continuum web app (Gated Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-continuum-for-code-vu",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-----amazon-ec2-m6-and-ama",
+    "cloud": "aws",
+    "service": "",
+    "feature": "\u200b\u200b\u200b\u200bAmazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview\u200b\u200b\u200b",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-ec2-p7-verarubin-u",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-identity-and-access-m",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws--introducing-aws-continuu",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "\u200bIntroducing AWS Continuum for threats (Gated Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-storage-optim",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-continuum-for-penetra",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-aws-announces-preview-of-",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-ec2-c9gn-instances",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-introducing-memory-optimi",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "aws-amazon-cloudwatch-omni-no",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
+    "id": "gcp-december-01--2026",
+    "cloud": "gcp",
+    "service": "General",
+    "feature": "December 01, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-01"
+  },
+  {
     "id": "aws-aws-interconnect---last-m",
     "cloud": "aws",
     "service": "General",
@@ -7,7 +392,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-11-30"
   },
   {
@@ -41,6 +426,17 @@
     "status": "Not Supported",
     "version": "--",
     "lag": 0,
+    "date": "2026-11-30"
+  },
+  {
+    "id": "gcp-november-30--2026",
+    "cloud": "gcp",
+    "service": "General",
+    "feature": "November 30, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
     "date": "2026-11-30"
   },
   {
@@ -392,7 +788,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 3,
+    "lag": 4,
     "date": "2026-11-27"
   },
   {
@@ -436,7 +832,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 4,
+    "lag": 5,
     "date": "2026-11-26"
   },
   {
@@ -601,7 +997,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-11-25"
   },
   {
@@ -678,7 +1074,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-11-24"
   },
   {
@@ -821,7 +1217,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-11-23"
   },
   {
@@ -1162,7 +1558,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 9,
+    "lag": 10,
     "date": "2026-11-21"
   },
   {
@@ -1206,7 +1602,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 10,
+    "lag": 11,
     "date": "2026-11-20"
   },
   {
@@ -2009,7 +2405,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 11,
+    "lag": 12,
     "date": "2026-11-19"
   },
   {
@@ -2031,7 +2427,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_18_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 12,
+    "lag": 13,
     "date": "2026-11-18"
   },
   {
@@ -2295,7 +2691,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_17_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-11-17"
   },
   {
@@ -2658,7 +3054,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-11-17"
   },
   {
@@ -2669,7 +3065,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-11-17"
   },
   {
@@ -2702,7 +3098,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-11-17"
   },
   {
@@ -2724,7 +3120,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_16_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 14,
+    "lag": 15,
     "date": "2026-11-16"
   },
   {
@@ -2933,7 +3329,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_15_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 15,
+    "lag": 16,
     "date": "2026-11-15"
   },
   {
@@ -2944,7 +3340,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_14_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 16,
+    "lag": 17,
     "date": "2026-11-14"
   },
   {
@@ -3065,7 +3461,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_13_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 17,
+    "lag": 18,
     "date": "2026-11-13"
   },
   {
@@ -3076,7 +3472,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_12_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 18,
+    "lag": 19,
     "date": "2026-11-12"
   },
   {
@@ -3296,7 +3692,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_11_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 19,
+    "lag": 20,
     "date": "2026-11-11"
   },
   {
@@ -4209,7 +4605,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 25,
+    "lag": 26,
     "date": "2026-11-05"
   },
   {
@@ -4671,7 +5067,7 @@
     "link": "https://docs.cloud.google.com/release-notes#October_31_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 30,
+    "lag": 31,
     "date": "2026-10-31"
   },
   {
