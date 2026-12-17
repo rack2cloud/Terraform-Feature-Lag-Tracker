@@ -18,7 +18,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -29,7 +29,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -38,6 +38,138 @@
     "service": "General",
     "feature": "December 16, 2026",
     "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-aws-identity-and-access-m",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-aurora-dsql-now-su",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Aurora DSQL now supports savepoints",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-fsx-for-openzfs-no",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-workspaces-applica",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-ec2-m8a-instances-",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-rds-for-mariadb-su",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-elasticache-now-su",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon ElastiCache now supports Valkey 9.2",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-rds-simplifies-enc",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-ecs-managed-instan",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-aws-iam-identity-center-n",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS IAM Identity Center now supports multiple external identity providers",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-cloudwatch-logs-su",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "azure-sovereignty-you-can-verif",
+    "cloud": "azure",
+    "service": "General",
+    "feature": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer",
+    "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
     "status": "Not Supported",
     "version": "--",
     "lag": 0,
@@ -51,7 +183,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -62,7 +194,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-15"
   },
   {
@@ -73,7 +205,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-15"
   },
   {
@@ -84,7 +216,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-15"
   },
   {
@@ -95,7 +227,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-15"
   },
   {
@@ -139,7 +271,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -150,7 +282,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -161,7 +293,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -172,7 +304,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -183,7 +315,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -194,7 +326,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -205,7 +337,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -216,7 +348,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -227,7 +359,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-15"
   },
   {
@@ -238,7 +370,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-15"
   },
   {
@@ -260,7 +392,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-14"
   },
   {
@@ -271,7 +403,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-14"
   },
   {
@@ -392,7 +524,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 2,
+    "lag": 3,
     "date": "2026-12-14"
   },
   {
@@ -414,7 +546,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-14"
   },
   {
@@ -425,7 +557,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-14"
   },
   {
@@ -480,7 +612,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 3,
+    "lag": 4,
     "date": "2026-12-13"
   },
   {
@@ -491,7 +623,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 4,
+    "lag": 5,
     "date": "2026-12-12"
   },
   {
@@ -579,7 +711,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-11"
   },
   {
@@ -700,7 +832,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-10"
   },
   {
@@ -810,7 +942,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-09"
   },
   {
@@ -854,7 +986,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 8,
+    "lag": 9,
     "date": "2026-12-08"
   },
   {
@@ -1118,7 +1250,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 9,
+    "lag": 10,
     "date": "2026-12-07"
   },
   {
@@ -1184,7 +1316,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 10,
+    "lag": 11,
     "date": "2026-12-06"
   },
   {
@@ -1195,7 +1327,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 11,
+    "lag": 12,
     "date": "2026-12-05"
   },
   {
@@ -1217,7 +1349,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 12,
+    "lag": 13,
     "date": "2026-12-04"
   },
   {
@@ -1239,7 +1371,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-12-03"
   },
   {
@@ -1404,7 +1536,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 14,
+    "lag": 15,
     "date": "2026-12-02"
   },
   {
@@ -1811,7 +1943,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 15,
+    "lag": 16,
     "date": "2026-12-01"
   },
   {
@@ -1866,7 +1998,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 16,
+    "lag": 17,
     "date": "2026-11-30"
   },
   {
@@ -2218,7 +2350,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 19,
+    "lag": 20,
     "date": "2026-11-27"
   },
   {
@@ -2262,7 +2394,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 20,
+    "lag": 21,
     "date": "2026-11-26"
   },
   {
@@ -2427,7 +2559,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 21,
+    "lag": 22,
     "date": "2026-11-25"
   },
   {
@@ -2504,7 +2636,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 22,
+    "lag": 23,
     "date": "2026-11-24"
   },
   {
@@ -2647,7 +2779,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 23,
+    "lag": 24,
     "date": "2026-11-23"
   },
   {
@@ -2988,7 +3120,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 25,
+    "lag": 26,
     "date": "2026-11-21"
   },
   {
@@ -3032,7 +3164,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 26,
+    "lag": 27,
     "date": "2026-11-20"
   },
   {
@@ -3835,7 +3967,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 27,
+    "lag": 28,
     "date": "2026-11-19"
   },
   {
@@ -3857,7 +3989,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_18_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 28,
+    "lag": 29,
     "date": "2026-11-18"
   },
   {
@@ -4121,7 +4253,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_17_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-17"
   },
   {
@@ -4550,7 +4682,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_16_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 30,
+    "lag": 31,
     "date": "2026-11-16"
   },
   {
@@ -4759,7 +4891,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_15_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 31,
+    "lag": 32,
     "date": "2026-11-15"
   },
   {
@@ -4770,7 +4902,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_14_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 32,
+    "lag": 33,
     "date": "2026-11-14"
   },
   {
