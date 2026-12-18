@@ -1,5 +1,302 @@
 [
   {
+    "id": "gcp-december-18--2026",
+    "cloud": "gcp",
+    "service": "General",
+    "feature": "December 18, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-18"
+  },
+  {
+    "id": "aws-apache-iceberg-materializ",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-cloudformation-introd",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-connect-expands-an",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-connect-customer-n",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-evs-now-supports-i",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-mwaa-provisioned-e",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-cloudwatch-now-sup",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon CloudWatch now supports AWS Config configuration items",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-s3-server-access-l",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-announces-payment-thr",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-announcing-database-clust",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-user-experience-custo",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-ec2-c9g--c9gd--m9g",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-workspaces-applica",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-rds-for-db2-now-su",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-polly-adds-6-new-l",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-connect-customer-n",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Connect Customer now supports persisted flow attributes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-lambda-now-supports-l",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-deadline-cloud-now-su",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Deadline Cloud now supports ComfyUI",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-sagemaker-ai-flexi",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-sagemaker-flexible",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-ses-introduces-a-h",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-marketplace-sellers-c",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Marketplace sellers can now set a custom disbursement frequency",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-amazon-ses-now-helps-iden",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon SES now helps identify auto-replies in event notifications",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-partner-central-now-s",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "aws-aws-waf-now-detects-agent",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
+    "id": "gcp-december-17--2026",
+    "cloud": "gcp",
+    "service": "General",
+    "feature": "December 17, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-17"
+  },
+  {
     "id": "aws-amazon-connect-customer-m",
     "cloud": "aws",
     "service": "",
@@ -7,7 +304,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -40,7 +337,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-16"
   },
   {
@@ -51,7 +348,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -62,7 +359,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -73,7 +370,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -84,7 +381,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -95,7 +392,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -106,7 +403,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -117,7 +414,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -173,6 +470,28 @@
     "status": "Not Supported",
     "version": "--",
     "lag": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-amazon-ec2-high-memory-u7",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-16"
+  },
+  {
+    "id": "aws-aws-clean-rooms-supports-",
+    "cloud": "aws",
+    "service": "General",
+    "feature": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
     "date": "2026-12-16"
   },
   {
@@ -359,7 +678,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 2,
+    "lag": 3,
     "date": "2026-12-15"
   },
   {
@@ -524,7 +843,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 3,
+    "lag": 4,
     "date": "2026-12-14"
   },
   {
@@ -601,7 +920,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 2,
+    "lag": 3,
     "date": "2026-12-14"
   },
   {
@@ -612,7 +931,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 4,
+    "lag": 5,
     "date": "2026-12-13"
   },
   {
@@ -623,7 +942,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-12"
   },
   {
@@ -711,7 +1030,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-11"
   },
   {
@@ -832,7 +1151,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-10"
   },
   {
@@ -942,7 +1261,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 8,
+    "lag": 9,
     "date": "2026-12-09"
   },
   {
@@ -964,7 +1283,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-09"
   },
   {
@@ -986,7 +1305,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 9,
+    "lag": 10,
     "date": "2026-12-08"
   },
   {
@@ -1250,7 +1569,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 10,
+    "lag": 11,
     "date": "2026-12-07"
   },
   {
@@ -1316,7 +1635,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 11,
+    "lag": 12,
     "date": "2026-12-06"
   },
   {
@@ -1327,7 +1646,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 12,
+    "lag": 13,
     "date": "2026-12-05"
   },
   {
@@ -1349,7 +1668,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-12-04"
   },
   {
@@ -1371,7 +1690,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 14,
+    "lag": 15,
     "date": "2026-12-03"
   },
   {
@@ -1536,7 +1855,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 15,
+    "lag": 16,
     "date": "2026-12-02"
   },
   {
@@ -1943,7 +2262,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 16,
+    "lag": 17,
     "date": "2026-12-01"
   },
   {
@@ -1998,7 +2317,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 17,
+    "lag": 18,
     "date": "2026-11-30"
   },
   {
@@ -2350,7 +2669,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 20,
+    "lag": 21,
     "date": "2026-11-27"
   },
   {
@@ -2394,7 +2713,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 21,
+    "lag": 22,
     "date": "2026-11-26"
   },
   {
@@ -2559,7 +2878,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 22,
+    "lag": 23,
     "date": "2026-11-25"
   },
   {
@@ -2636,7 +2955,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 23,
+    "lag": 24,
     "date": "2026-11-24"
   },
   {
@@ -2779,7 +3098,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_23_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 24,
+    "lag": 25,
     "date": "2026-11-23"
   },
   {
@@ -3120,7 +3439,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 26,
+    "lag": 27,
     "date": "2026-11-21"
   },
   {
@@ -3164,7 +3483,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 27,
+    "lag": 28,
     "date": "2026-11-20"
   },
   {
@@ -3967,7 +4286,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 28,
+    "lag": 29,
     "date": "2026-11-19"
   },
   {
@@ -3989,7 +4308,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_18_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-18"
   },
   {
@@ -4253,7 +4572,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_17_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 30,
+    "lag": 31,
     "date": "2026-11-17"
   },
   {
@@ -4616,7 +4935,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-17"
   },
   {
@@ -4627,7 +4946,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-17"
   },
   {
@@ -4660,7 +4979,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-17"
   },
   {
@@ -4682,7 +5001,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_16_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 31,
+    "lag": 32,
     "date": "2026-11-16"
   },
   {
