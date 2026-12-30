@@ -1,5 +1,49 @@
 [
   {
+    "id": "aws-amazon-ec2-supports-organ",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-29"
+  },
+  {
+    "id": "aws-amazon-connect-customer-n",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-29"
+  },
+  {
+    "id": "aws-amazon-rds-blue-green-dep",
+    "cloud": "aws",
+    "service": "",
+    "feature": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 0,
+    "date": "2026-12-29"
+  },
+  {
+    "id": "gcp-december-29--2026",
+    "cloud": "gcp",
+    "service": "General",
+    "feature": "December 29, 2026",
+    "link": "https://docs.cloud.google.com/release-notes#December_29_2026",
+    "status": "Not Supported",
+    "version": "--",
+    "lag": 1,
+    "date": "2026-12-29"
+  },
+  {
     "id": "aws-aws-quick-brings-flows-au",
     "cloud": "aws",
     "service": "General",
@@ -7,7 +51,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-28"
   },
   {
@@ -18,7 +62,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 0,
+    "lag": 1,
     "date": "2026-12-28"
   },
   {
@@ -29,7 +73,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_28_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 1,
+    "lag": 2,
     "date": "2026-12-28"
   },
   {
@@ -40,7 +84,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_26_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 3,
+    "lag": 4,
     "date": "2026-12-26"
   },
   {
@@ -51,7 +95,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-24"
   },
   {
@@ -62,7 +106,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 4,
+    "lag": 5,
     "date": "2026-12-24"
   },
   {
@@ -73,7 +117,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_24_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-24"
   },
   {
@@ -84,7 +128,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-23"
   },
   {
@@ -95,7 +139,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-23"
   },
   {
@@ -106,7 +150,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -117,7 +161,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -128,7 +172,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -139,7 +183,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -150,7 +194,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -161,7 +205,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 5,
+    "lag": 6,
     "date": "2026-12-23"
   },
   {
@@ -183,7 +227,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-23"
   },
   {
@@ -194,7 +238,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -205,7 +249,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -216,7 +260,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-22"
   },
   {
@@ -227,7 +271,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-22"
   },
   {
@@ -238,7 +282,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-22"
   },
   {
@@ -249,7 +293,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 6,
+    "lag": 7,
     "date": "2026-12-22"
   },
   {
@@ -260,7 +304,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -293,7 +337,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -304,7 +348,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -315,7 +359,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -326,7 +370,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-22"
   },
   {
@@ -337,7 +381,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 8,
+    "lag": 9,
     "date": "2026-12-21"
   },
   {
@@ -348,7 +392,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -359,7 +403,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -370,7 +414,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -381,7 +425,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -392,7 +436,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -403,7 +447,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -491,7 +535,7 @@
     "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
     "status": "Not Supported",
     "version": "--",
-    "lag": 7,
+    "lag": 8,
     "date": "2026-12-21"
   },
   {
@@ -502,7 +546,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 8,
+    "lag": 9,
     "date": "2026-12-21"
   },
   {
@@ -513,7 +557,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 10,
+    "lag": 11,
     "date": "2026-12-19"
   },
   {
@@ -524,7 +568,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 11,
+    "lag": 12,
     "date": "2026-12-18"
   },
   {
@@ -711,7 +755,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 10,
+    "lag": 11,
     "date": "2026-12-18"
   },
   {
@@ -1030,7 +1074,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 12,
+    "lag": 13,
     "date": "2026-12-17"
   },
   {
@@ -1041,7 +1085,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 11,
+    "lag": 12,
     "date": "2026-12-17"
   },
   {
@@ -1085,7 +1129,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 13,
+    "lag": 14,
     "date": "2026-12-16"
   },
   {
@@ -1217,7 +1261,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 12,
+    "lag": 13,
     "date": "2026-12-16"
   },
   {
@@ -1415,7 +1459,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 14,
+    "lag": 15,
     "date": "2026-12-15"
   },
   {
@@ -1580,7 +1624,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 15,
+    "lag": 16,
     "date": "2026-12-14"
   },
   {
@@ -1657,7 +1701,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 14,
+    "lag": 15,
     "date": "2026-12-14"
   },
   {
@@ -1668,7 +1712,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 16,
+    "lag": 17,
     "date": "2026-12-13"
   },
   {
@@ -1679,7 +1723,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 17,
+    "lag": 18,
     "date": "2026-12-12"
   },
   {
@@ -1767,7 +1811,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 18,
+    "lag": 19,
     "date": "2026-12-11"
   },
   {
@@ -1888,7 +1932,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 19,
+    "lag": 20,
     "date": "2026-12-10"
   },
   {
@@ -1998,7 +2042,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 20,
+    "lag": 21,
     "date": "2026-12-09"
   },
   {
@@ -2020,7 +2064,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 19,
+    "lag": 20,
     "date": "2026-12-09"
   },
   {
@@ -2042,7 +2086,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 21,
+    "lag": 22,
     "date": "2026-12-08"
   },
   {
@@ -2306,7 +2350,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 22,
+    "lag": 23,
     "date": "2026-12-07"
   },
   {
@@ -2372,7 +2416,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 23,
+    "lag": 24,
     "date": "2026-12-06"
   },
   {
@@ -2383,7 +2427,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 24,
+    "lag": 25,
     "date": "2026-12-05"
   },
   {
@@ -2405,7 +2449,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 25,
+    "lag": 26,
     "date": "2026-12-04"
   },
   {
@@ -2427,7 +2471,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 26,
+    "lag": 27,
     "date": "2026-12-03"
   },
   {
@@ -2592,7 +2636,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 27,
+    "lag": 28,
     "date": "2026-12-02"
   },
   {
@@ -2999,7 +3043,7 @@
     "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 28,
+    "lag": 29,
     "date": "2026-12-01"
   },
   {
@@ -3054,7 +3098,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 29,
+    "lag": 30,
     "date": "2026-11-30"
   },
   {
@@ -3406,7 +3450,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 32,
+    "lag": 33,
     "date": "2026-11-27"
   },
   {
@@ -3450,7 +3494,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 33,
+    "lag": 34,
     "date": "2026-11-26"
   },
   {
@@ -3604,7 +3648,7 @@
     "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
     "status": "Not Supported",
     "version": "--",
-    "lag": 34,
+    "lag": 35,
     "date": "2026-11-25"
   },
   {
@@ -5661,7 +5705,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 41,
+    "lag": 42,
     "date": "2026-11-17"
   },
   {
@@ -5672,7 +5716,7 @@
     "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
     "status": "Not Supported",
     "version": "--",
-    "lag": 41,
+    "lag": 42,
     "date": "2026-11-17"
   },
   {
